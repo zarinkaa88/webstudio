@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1170px;
+    margin: 0 auto;
+}
+.header{
+    padding: 25px 0;
+}
+.header-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-block-left{
+    display: flex;
+    gap: 93px;
+    align-items: center;
+}
+h1 > span {
+    color: #2196F3;
+}
+.header-menu{
+    display: flex;
+    gap: 50px;
+    list-style-type: none;
+}
+.header-item{
+    cursor: pointer;
+}
+.header-block-right{
+    display: flex;
+    gap: 50px;
+}
+.header-link{
+    color: black;
+    text-decoration: none;
+}
+/*header-end*/
+
+.first{
+    background: rgba(47, 48, 58, 1);
+    padding: 200px 0;
+    text-align: center;
+}
+.first-title{
+    color: white;
+    font-size: 44px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+.first-btn{
+    padding: 10px 32px;
+    background-color: #2196F3;
+    color: white;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+/*first-end*/
+
+.second{
+    padding: 80px 0 94px;
+}
+.second-block{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.second-title{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.second-text{
+    font-size: 14px;
+    color: rgba(117, 117, 117, 1);
+}
+/*second-end*/
+
+.third{
+    padding-bottom:94px ;
+}
+.third-title{
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 36px;
+}
+.third-block{
+    display: flex;
+    gap: 30px ;
+}
+/*third-end*/
+.four{
+    background: rgba(245, 244, 250, 1);
+    padding: 94px 0;
+}
+.four-title{
+    text-align: center ;
+    margin-bottom: 50px;
+    font-size: 36px;
+}
+.four-block{
+    display: flex;
+    gap: 30px;
+}
+.four-box{
+    width: calc( 25% - 22.5px);
+    background-color: white;
+}
+.four-box-img{
+    max-width: 100%;
+}
+.four-box-title{
+    text-align: center ;
+    margin: 30px 0 10px ;
+}
+.four-box-text{
+    text-align: center ;
+    margin-bottom: 30px;
+    color: rgba(117, 117, 117, 1 );
+}
+/*main-end*/
+.footer {
+    background: rgba( 47, 48, 58,1) ;
+    padding: 55px 0;
+}
+.footer-title {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: white;
+}
+.footer-title > span{
+    color: #2196F3;
+}
+.footer-text1{
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: white;
+}
+.footer-text2{
+    margin: 10px 0;
+}
+.footer-link {
+    color: rgba(225, 225, 225, 0.6) ;
+    text-decoration: none;
+}
+
