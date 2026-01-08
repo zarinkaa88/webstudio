@@ -6,6 +6,10 @@
 .container{
     max-width: 1170px;
     margin: 0 auto;
+    padding: 0 15px;
+}
+img{
+    max-width: 100%;
 }
 .header{
     padding: 25px 0;
@@ -39,6 +43,9 @@ h1 > span {
     color: black;
     text-decoration: none;
 }
+.header-burger{
+    display: none;
+}
 /*header-end*/
 .first{
     padding: 94px 0;
@@ -64,6 +71,7 @@ h1 > span {
     gap: 36px ;
     align-items: center;
     flex-wrap: wrap;
+    justify-content: center;
 }
 .first-block-bottom-box{
     width:  calc(33.33333% - 24px) ;
@@ -114,3 +122,59 @@ h1 > span {
     color: rgba(225, 225, 225, 0.6) ;
     text-decoration: none;
 }
+/*footer-end*/
+
+@media screen and (max-width: 910px){
+    .header-burger {
+        display: block;
+        width: 40px;
+    }
+    .header-block-right {
+        display: none;
+    }
+}
+@media screen and (max-width: 680px){
+    .header-menu{
+        display: none;
+    }
+}
+@media screen and (max-width: 460px){
+    .header-title {
+        font-size: 22px;
+    }
+    .header-burger {
+        display: block;
+        width: 30px;
+    }
+}
+/*adaptive header-end*/
+@media screen and (max-width: 768px){
+    .first-block-top{
+        flex-wrap: wrap;
+    }
+    .first-block-bottom-box{
+        width: calc(50% - 24px) ;
+    }
+}
+@media screen and (max-width: 479px){
+    .first-block-bottom-box{
+        width: calc(100% - 24px) ;
+        text-align: center;
+    }
+}
+/*adaptive first-end*/
+@media screen and (max-width: 380px){
+    .footer-title {
+        font-size: 20px;
+    }
+    .footer-text1{
+        font-size: 14px;
+    }
+    .footer-text2{
+        font-size: 12px;
+    }
+    .footer-text3{
+        font-size: 12px;
+    }
+}
+/*adaptive footer-end*/

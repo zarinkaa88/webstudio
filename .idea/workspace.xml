@@ -1,31 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="082a4b98-771b-4d7c-9d41-4fe83864e1ce" name="Default Changelist" comment="" />
+    <list default="true" id="a660fd4b-002a-4332-a04c-3f5cfb80960a" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webStudio/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/webStudio/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webStudio/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/webStudio/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webStudio/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/webStudio/portfoilo.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/webStudio/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/webStudio/style2.css" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="HTML File" />
-        <option value="CSS File" />
-      </list>
-    </option>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectId" id="356H64xKuQXeA9liqBYxkzzztJo" />
+  <component name="ProjectId" id="37sa5rK09hWpVCqKpEmEbUaqcQu" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showExcludedFiles" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent">
-    <property name="DefaultHtmlFileTemplate" value="HTML File" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="list.type.of.created.stylesheet" value="CSS" />
     <property name="node.js.detected.package.eslint" value="true" />
     <property name="node.js.detected.package.tslint" value="true" />
     <property name="node.js.path.for.package.eslint" value="project" />
@@ -33,37 +34,24 @@
     <property name="node.js.selected.package.eslint" value="(autodetect)" />
     <property name="node.js.selected.package.tslint" value="(autodetect)" />
   </component>
-  <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\Студент\Desktop\zarina\webStudio\webStudio" />
-    </key>
-  </component>
   <component name="SvnConfiguration">
     <configuration />
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="082a4b98-771b-4d7c-9d41-4fe83864e1ce" name="Default Changelist" comment="" />
-      <created>1762423422956</created>
+      <changelist id="a660fd4b-002a-4332-a04c-3f5cfb80960a" name="Default Changelist" comment="" />
+      <created>1767694051801</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1762423422956</updated>
-      <workItem from="1762423426799" duration="1775000" />
-      <workItem from="1762425246348" duration="1796000" />
-      <workItem from="1762427069927" duration="1781000" />
-      <workItem from="1762428887510" duration="1196000" />
-      <workItem from="1762596339250" duration="9000" />
-      <workItem from="1762596354512" duration="3000" />
-      <workItem from="1762596368916" duration="4000" />
-      <workItem from="1762598145317" duration="1783000" />
-      <workItem from="1762599957742" duration="1786000" />
-      <workItem from="1762601773367" duration="1342000" />
-      <workItem from="1762856237507" duration="28000" />
-      <workItem from="1762856447393" duration="24000" />
-      <workItem from="1762857193140" duration="37000" />
-      <workItem from="1762862207260" duration="104000" />
-      <workItem from="1763033657351" duration="390000" />
-      <workItem from="1763034069640" duration="612000" />
+      <updated>1767694051801</updated>
+      <workItem from="1767694053035" duration="150000" />
+      <workItem from="1767694295382" duration="58000" />
+      <workItem from="1767694504519" duration="1277000" />
+      <workItem from="1767695804719" duration="1788000" />
+      <workItem from="1767697618426" duration="1789000" />
+      <workItem from="1767699429531" duration="1081000" />
+      <workItem from="1767700575769" duration="4000" />
+      <workItem from="1767700636675" duration="73000" />
     </task>
     <servers />
   </component>

@@ -6,6 +6,10 @@
 .container{
     max-width: 1170px;
     margin: 0 auto;
+    padding: 0 15px;
+}
+img{
+    max-width: 100%;
 }
 .header{
     padding: 25px 0;
@@ -39,6 +43,9 @@ h1 > span {
     color: black;
     text-decoration: none;
 }
+.header-burger{
+    display: none;
+}
 /*header-end*/
 
 .first{
@@ -67,7 +74,8 @@ h1 > span {
 }
 .second-block{
     display: flex;
-    justify-content: space-between;
+    /*justify-content: space-between;*/
+    gap: 100px;
     align-items: center;
 }
 .second-title{
@@ -104,6 +112,8 @@ h1 > span {
 }
 .four-block{
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 30px;
 }
 .four-box{
@@ -147,4 +157,110 @@ h1 > span {
     color: rgba(225, 225, 225, 0.6) ;
     text-decoration: none;
 }
+/*footer-end*/
 
+@media screen and (max-width: 910px){
+    .header-burger {
+        display: block;
+        width: 40px;
+    }
+    .header-block-right {
+        display: none;
+    }
+}
+@media screen and (max-width: 680px){
+    .header-menu{
+        display: none;
+    }
+}
+@media screen and (max-width: 460px){
+    .header-title {
+       font-size: 22px;
+    }
+    .header-burger {
+        display: block;
+        width: 30px;
+    }
+}
+/*adaptive header-end*/
+@media screen and (max-width: 910px){
+    .first-title{
+        font-size: 34px;
+    }
+}
+@media screen and (max-width: 580px){
+    .first-title{
+        font-size: 34px;
+    }
+}
+@media screen and (max-width: 500px){
+    .first-title{
+        font-size: 22px;
+    }
+    .first-btn{
+        padding: 5px 16px;
+    }
+}
+@media screen and (max-width: 359px){
+    .first-title{
+        font-size: 20px;
+    }
+}
+/*adaptive first-end*/
+@media screen and (max-width: 1250px){
+    .second-block{
+       flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+/*adaptive second-end*/
+
+@media screen and (max-width: 1250px){
+    .third-block{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+@media screen and (max-width: 380px){
+    .third-title{
+        font-size: 26px;
+    }
+}
+/*adaptive third-end*/
+@media screen and (max-width: 850px){
+    .four-box {
+        width: calc( 33% - 22.5px);
+    }
+}
+@media screen and (max-width: 680px){
+    .four-box {
+        width: calc( 50% - 22.5px);
+    }
+    .four-title{
+        font-size: 30px;
+    }
+}
+@media screen and (max-width: 380px){
+    .four-box {
+        width: calc( 100% - 22.5px);
+    }
+    .four-title{
+        font-size: 26px;
+    }
+}
+/*adaptive four-end*/
+@media screen and (max-width: 380px){
+    .footer-title {
+        font-size: 20px;
+    }
+    .footer-text1{
+        font-size: 14px;
+    }
+    .footer-text2{
+        font-size: 12px;
+    }
+    .footer-text3{
+        font-size: 12px;
+    }
+}
+/*adaptive footer-end*/
